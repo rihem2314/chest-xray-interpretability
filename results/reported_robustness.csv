@@ -1,0 +1,4 @@
+Model,Border_Sensitivity_pp,Center_Sensitivity_pp,Border_Flip_pct,Center_Flip_pct
+Baseline,5.92,20.10,5.25,20.90
+Fine-Tuned,2.23,9.77,1.79,8.09
+Robust Fine-Tuned,4.64,7.41,3.99,5.57

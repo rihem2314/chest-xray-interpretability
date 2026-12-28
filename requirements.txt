@@ -1,0 +1,18 @@
+# Install a compatible torch/torchvision pair first using https://pytorch.org/get-started/locally/
+torch
+torchvision
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+scikit-learn
+tqdm
+jupyterlab
+ipywidgets
+lime==0.2.0.1
+scikit-image
+shap
+opencv-python
+torchxrayvision
+pytest
